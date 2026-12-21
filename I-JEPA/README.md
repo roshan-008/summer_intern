@@ -1,6 +1,6 @@
 # Self-Supervised Visual Understanding from  Masked Images (I-JEPA)
 <p align="center">
-  <img src="Images_added/image.png" alt="Cover pic" width="500">
+  <img src="assets/media/result_3.png" alt="Cover pic" width="500">
 </p>
 
 ## Overview 
@@ -120,7 +120,7 @@ Context Representations + Positional Mask Tokens → Predictor → Predicted Tar
 The model learns to "fill in the blanks" in representation space rather than pixel space. Given a partial view of an image (the context), it predicts what the abstract features of the hidden regions (the targets) should look like. For example, if the context shows the body and legs of a horse, the predictor should produce an embedding for the hidden head region that is semantically consistent with "horse head", without needing to reconstruct exact pixels, textures, or colors. This pushes the encoder toward high-level semantics instead of low-level detail.
 
 <p align="center">
-  <img src="Images_added/I_JEPA Summer_Intern_Project.png" alt="Cover pic" width="650">
+  <img src="assets/media/I-JEPA_architecture.png" alt="Cover pic" width="650">
 </p>
 
 ### Mathematical Formulation
@@ -207,8 +207,8 @@ This ensures that the predicted embeddings of masked regions match the target en
 <p align="center">
   <table>
     <tr>
-      <td><img src="Images_added/Your paragraph text (3).png" alt="First Image" width="350"></td>
-      <td><img src="Images_added/Your paragraph text.png" alt="Second Image" width="350"></td>
+      <td><img src="assets/media/result_1.png" alt="First Image" width="350"></td>
+      <td><img src="assets/media/result_4.png" alt="Second Image" width="350"></td>
     </tr>
   </table>
 </p>
