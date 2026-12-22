@@ -1,0 +1,99 @@
+
+== Test 1: boot, no RC yet
+   [GCS] Calibrating barometer
+   [GCS] Barometer 1 calibration complete
+   [GCS] Barometer 2 calibration complete
+   [GCS] ArduPilot Ready
+   [GCS] Herkulex v2: 4 arm(s), bus0 SERIAL1
+   [GCS] EKF3 IMU0 initialised
+   [GCS] EKF3 IMU1 initialised
+   [GCS] AHRS: EKF3 active
+   [GCS] EKF3 IMU0 tilt alignment complete
+   [GCS] EKF3 IMU1 tilt alignment complete
+   [GCS] EKF3 IMU0 MAG0 initial yaw alignment complete
+   [GCS] EKF3 IMU1 MAG0 initial yaw alignment complete
+PASS  boot marker  
+PASS  all 4 servos torqued by driver  {21: (748, True, False), 8: (748, True, False), 2: (765, True, False), 1: (307, True, False)}
+PASS  arms did not move before RC (M9)  {21: (748, True, False), 8: (748, True, False), 2: (765, True, False), 1: (307, True, False)}
+   [GCS] RC7: SaveWaypoint LOW
+PASS  rover switch at RC start: arms stay at MIN  {21: (748, True, False), 8: (748, True, False), 2: (765, True, False), 1: (307, True, False)}
+
+== Test 3: disarmed RC8 flicks
+   [GCS] GPS 1: probing for u-blox at 230400 baud
+   [GCS] GPS 1: detected u-blox
+PASS  rover->aerial reaches MAX  {21: (457, True, False), 8: (457, True, False), 2: (486, True, False), 1: (569, True, False)}
+PASS  move takes ~MRPH_HK_TIME (2.0s)  took 2.07s
+PASS  aerial->rover reaches MIN  took 2.08s
+
+== Test 4: arm in rover
+   [GCS] Arm: Accels inconsistent
+   [GCS] Arming motors
+PASS  armed in rover mode  
+PASS  rover armed: SERVO1-4 stay 1000  peak 1000
+
+== Test 5: rover->aerial while armed
+   [GCS] EKF3 IMU0 origin set
+   [GCS] EKF3 IMU1 origin set
+PASS  arms arrived  t=1.9452428817749023
+PASS  motors released  t=2.0765626430511475 servo=[1007, 1007, 1007, 1007]
+PASS  motors not before arms arrived (C2)  arrive 1.95s motors 2.08s
+
+== Test 8: MAV_CMD_USER_3 while armed
+PASS  USER_3 armed -> DENIED  result 2
+
+== Test 6: servo ID 8 unpowered during rover->aerial
+PASS  back in rover: motors 1000, arms MIN  servo [1000, 1000, 1000, 1000]
+   [GCS] Herkulex: arm 2 (ID 8) not responding
+   [GCS] Morph held: Herkulex: arm 2 not responding
+   [GCS] Morph held: Herkulex: arm 2 not responding
+PASS  motors held at 1000 while arm 2 dead  peak 1000
+PASS  "not responding" reported  
+PASS  "Morph held" after HK_TMOUT  
+   [GCS] Herkulex: arm 2 online
+PASS  "arm 2 online" after revive  
+PASS  arm 2 finishes move to MAX  {21: (455, True, False), 8: (466, True, False), 2: (484, True, False), 1: (570, True, False)}
+PASS  motors release after revive  after 1.99s
+   [GCS] Disarming motors
+   [GCS] Field Elevation Set: 584m
+PASS  disarmed  
+
+== Test 2: sticky VOLT fault on ID 2 (arm 3)
+   [GCS] Herkulex: arm 3 fault VOLT
+PASS  "arm 3 fault VOLT" reported  
+   [GCS] Arm: Herkulex: arm 3 fault 0x01
+   [GCS] Arm: Herkulex: arm 3 fault 0x01
+   [GCS] EKF3 IMU0 is using GPS
+   [GCS] EKF3 IMU1 is using GPS
+PASS  arming refused with fault  
+PASS  prearm names fault  
+   [GCS] Herkulex: arm 3 fault cleared
+PASS  "fault cleared" reported  
+
+== Test 7: HERKCAL_CH=2 blocks arming
+   [GCS] Arm: Herkulex: calibration on (HERKCAL_CH)
+   [GCS] Arm: Herkulex: calibration on (HERKCAL_CH)
+PASS  arming refused in calibration  
+PASS  prearm says calibration on  
+PASS  USER_1 jog without HERKCAL_CH -> FAILED  result 4
+
+== Test 9: calibration of arm 1 (ID 21) via switches
+   [GCS] Herkulex: set HERKCAL_CH=1 to jog
+   [GCS] Herkulex: arm 1 torque OFF (free)
+PASS  torque switch high -> ID 21 torque off  
+   [GCS] Herkulex: HERK1_MIN = 700
+PASS  record switch mid -> HERK1_MIN = 700  
+PASS  HERK1_MIN stored  value 700.0
+PASS  leaving calibration restores torque  
+PASS  no snap at torque-on  jogs (goal, playtime, pos): [(700, 10, 700), (455, 177, 700), (455, 179, 697), (455, 10, 455)]
+PASS  arm 1 then moves smoothly back to aerial  (455, True, False)
+
+== Test 10: dataflash HERK messages
+PASS  HERK log messages present  2164 msgs in 00000001.BIN
+    Ch2 Id8 St3 Tgt748 Pos748 Err0
+    Ch2 Id8 St3 Tgt748 Pos605 Err0
+    Ch1 Id21 St3 Tgt455 Pos455 Err0
+    Ch2 Id8 St3 Tgt455 Pos455 Err0
+    Ch2 Id8 St3 Tgt455 Pos455 Err0
+    Ch2 Id8 St3 Tgt455 Pos455 Err0
+
+==== SUMMARY: 35/35 passed
