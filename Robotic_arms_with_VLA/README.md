@@ -96,6 +96,10 @@ Dataset was trained on LeRobot ACT(Action Chunking with Transformer). ACT is an 
 ## Policy Deployment
 ![Autonomous Task Execution](images/deploy.gif) 
 
+## Team Members
+- E Sam Thomas
+- Deepashikha Pamnani
+
 
 
 
