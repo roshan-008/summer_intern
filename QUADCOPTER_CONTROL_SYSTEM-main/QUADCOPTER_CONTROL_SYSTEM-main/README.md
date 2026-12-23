@@ -156,6 +156,8 @@ $$A^T P + P A - P B R^{-1} B^T P + Q = 0$$
 ### Objective
 The Motor Mixer serves as the interface between high-level control commands (desired total thrust $F$ and moment/torque vector $\tau = [\tau_x, \tau_y, \tau_z]^T$) and the low-level physical actuators, determining individual motor speeds ($\omega_1^2, \omega_2^2, \omega_3^2, \omega_4^2$).
 
+
+
 The mapping from squared motor speeds to wrench inputs is given by:
 
 $$\begin{bmatrix} F \\ \tau_x \\ \tau_y \\ \tau_z \end{bmatrix} = M \begin{bmatrix} \omega_1^2 \\ \omega_2^2 \\ \omega_3^2 \\ \omega_4^2 \end{bmatrix}$$
@@ -185,3 +187,7 @@ $$\omega^2 = (M^T M)^{-1} M^T \begin{bmatrix} F \\ \tau_x \\ \tau_y \\ \tau_z \e
 [ASCEAS.1943-5525.0001336 (1).pdf](https://github.com/user-attachments/files/33455191/ASCEAS.1943-5525.0001336.1.pdf)
 
 [Control Strategies for 6-DOF Quadcopter UAVs_ Cascade PID Stabili (1).pdf](https://github.com/user-attachments/files/33455142/Control.Strategies.for.6-DOF.Quadcopter.UAVs_.Cascade.PID.Stabili.1.pdf)
+
+### Team Members
+1.Vikas Sharma\\
+2.Siddharta Moutri
