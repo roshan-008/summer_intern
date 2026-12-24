@@ -1,6 +1,6 @@
 # RL 2D Pilot — PPO Drone Controller
 
-**A Proximal Policy Optimization (PPO) agent, built from scratch in PyTorch, that learns to recover a randomly thrown 2D drone and fly it to a target using only two motor thrusts.**
+**A Proximal Policy Optimization (PPO) agent, built from scratch in PyTorch, that learns to recover a randomly thrown 2D drone and fly it to a target using only two motor thrusts**
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white" alt="Python">
