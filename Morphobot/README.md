@@ -8,8 +8,6 @@ The platform incorporates four integrated wheel–propeller assemblies, allowing
 
 The project focuses on mechanical design, structural analysis, actuation, propulsion integration, and system-level development of a transforming robotic platform.
 
----
-
 <h2 align="center">TABLE OF CONTENTS</h2>
 
 1. [Ground Mode](#1-ground-mode)
@@ -37,8 +35,6 @@ The project focuses on mechanical design, structural analysis, actuation, propul
    - [7.9 System Integration](#79-system-integration)
 8. [Gear Design Parameters](#8-gear-design-parameters)
 
----
-
 <h2 align="center">1. GROUND MODE</h2>
 
 The ground configuration enables Morphobot to operate as a four-wheeled rover. In this configuration, the four wheel–propeller assemblies are positioned to provide ground contact and mobility.
@@ -57,8 +53,6 @@ The wheel assemblies are integrated with the arm structures, creating a compact 
   <img src="Morphobot/ROVER_MOVE.gif" width="65%" alt="Morphobot Ground Movement">
 </p>
 
----
-
 <h2 align="center">2. AERIAL MODE</h2>
 
 In the aerial configuration, the four arms extend outward to establish a quadrotor arrangement. Each arm carries a high-speed BLDC motor and propeller assembly, providing the thrust required for flight.
@@ -76,8 +70,6 @@ The transformation mechanism repositions the arms from their ground configuratio
 <p align="center">
   <img src="Morphobot/FLIGHT.gif" width="65%" alt="Morphobot Flight Demonstration">
 </p>
-
----
 
 <h2 align="center">3. EXPLODED VIEW & COMPONENTs</h2>
 
@@ -98,8 +90,6 @@ The major subsystems include:
 - **Motor Mounts:** Provide the mounting interface for the BLDC propulsion motors.
 - **Landing Gear:** Provides ground clearance and support during landing and take-off.
 - **Electronic Components:** Include the flight controller, ESCs, power distribution, and associated wiring.
-
----
 
 <h2 align="center">4. MORPHING MECHANISM</h2>
 
@@ -122,8 +112,6 @@ The mechanism is designed around the following considerations:
 - Adequate clearance between moving components.
 - Structural support at the arm-to-body interfaces.
 - Minimisation of unwanted arm rotation under propulsion loads.
-
----
 
 <h2 align="center">5. MECHANICAL DESIGN & CAD ARCHITECTURE</h2>
 
@@ -154,7 +142,6 @@ The overall CAD assembly was evaluated in both ground and aerial configurations 
 <p align="center">
   <img src="Morphobot/IMAGES/SKETCH_TOP.png" width="65%" alt="Morphobot Top View Engineering Sketch">
 </p>
----
 
 <h2 align="center">6. ENGINEERING & DESIGN HIGHLIGHTS</h2>
 
@@ -226,10 +213,7 @@ The central body also includes:
 
 The components are arranged to facilitate assembly, maintenance, and access to the mechanical and electronic subsystems.
 
-
 Clearances are provided at the rotating interfaces, and the assembly incorporates accessible mounting points for the servos, motors, and central-body components.
-
----
 
 <h2 align="center">7. ACTUATION & ELECTRONICS</h2>
 
@@ -307,8 +291,6 @@ The overall architecture considers the placement of the flight controller, ESCs,
 
 <p align="center"><em>Electrical and Control Architecture</em></p>
 
----
-
 <h2 align="center">8. GEAR DESIGN PARAMETERS</h2>
 
 The gear arrangement is incorporated into the servo-driven wheel mechanism to transmit rotational motion from the servo to the wheel assembly.
@@ -336,7 +318,14 @@ The gear pair consists of a smaller pinion gear connected to the servo and a lar
 | Output Servo Speed | 30RPM |
 
 </div>
----
 
 <h2 align="center">MORPHOBOT</h2>
 <h3 align="center">One Platform. Two Modes. One Transforming System.</h3>
+
+<h2 align="center">TEAM MEMBERS</h2>
+
+| Team Member |
+|:---:|
+| [Shijin George](https://github.com/Shijingeo) |
+| [Rajat Mahapatra](https://github.com/Rajat-Mahapatra) |
+| [Devyani Landge](https://github.com/DevyaniLandge) |
